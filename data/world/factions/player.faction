@@ -1,5 +1,9 @@
 {
         "portraits":{
+		"player_female":[
+		    "graphics/portraits/TDB_04.png",
+			"graphics/portraits/TDB_03.png",
+		],
 		"standard_female":[
 		    "graphics/portraits/TDB_04.png",
 			"graphics/portraits/TDB_03.png",

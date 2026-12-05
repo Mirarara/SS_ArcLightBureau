@@ -5,8 +5,8 @@
   "modVersion": {
     "major": 1,
     "minor": 12,
-    "patch": 3en1
+    "patch": "3en2"
   },
-  "starsectorVersion": "0.98a-RC8",
-  "directDownloadURL": "https://github.com/Mirarara/SS_ArcLightBureau/releases/download/v1.12.3en1/ArcLightBureau-1.12.3en1.zip"
+  "starsectorVersion": "0.98.5a-RC9",
+  "directDownloadURL": "https://github.com/Mirarara/SS_ArcLightBureau/releases/download/v1.12.3en2/ArcLightBureau-1.12.3en2.zip"
 }

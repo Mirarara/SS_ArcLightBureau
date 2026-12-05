@@ -1,12 +1,12 @@
-# Arc Light Bureau
+# Arc Light Bureau 1.12.3en2
 
-English translation of Arc Light Bureau 1.12.3 for Starsector 0.98a-RC8.
+English translation of Arc Light Bureau 1.12.3 for Starsector 0.98.5a-RC9.
 Arc Light Bureau is the new name of Traverser Design Bureau mod.
 
 ## Requirements
 
 - LazyLib
-- MagicLib
+- MagicLib 1.6.2
 - GraphicsLib
 
 ## Installation
